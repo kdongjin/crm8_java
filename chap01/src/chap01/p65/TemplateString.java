@@ -22,9 +22,7 @@ public class TemplateString {
 		System.out.printf("당신의 나이는 %d세이고 10진법으로는 %d이다 \n",age, age);
 		System.out.printf("당신의 나이는 %d세이고 8진법으로는 %o이다 \n",age, age);
 		System.out.printf("당신의 나이는 %d세이고 16진법으로는 %x이다",age, age);
-
 	}
-
 }
 
 
