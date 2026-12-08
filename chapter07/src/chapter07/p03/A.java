@@ -4,6 +4,16 @@ public class A {
 	// 멤버변수
 	int m;
 	int n;
+	
+	//디폴트생성자: 디생
+	
+	//매개변수 있는생성자: 매생
+	public A(int m, int n) {
+		super();
+		System.out.println("매개변수 있는 생성자");
+		this.m = m;
+		this.n = n;
+	}
 
 	//멤버함수(getter, setter)
 	public int getM() {

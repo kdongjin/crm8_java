@@ -15,7 +15,6 @@ public class StaticTest {
 		staticModifyArray(array);
 		System.out.printf("%s\n", "*".repeat(30));
 		staticPrintArray(array);
-
 	}
 	
 	//배열값에 * 2 저장해주는 함수 
@@ -23,7 +22,6 @@ public class StaticTest {
 		array[0] = array[0] * 2;
 		array[1] = array[1] * 2;
 		array[2] = array[2] * 2;
-		
 	}
 
 	//정적멤버함수
