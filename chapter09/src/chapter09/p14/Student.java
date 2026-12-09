@@ -3,17 +3,29 @@ package chapter09.p14;
 public class Student {
 	//멤버변수(인변,정변): private
 	//인스턴스멤버변수
-	private String name;
+	public String name;
 	private int kor;
 	private int eng;
 	private int math;
 	//정적멤버변수(Student 모든객체들이 공통으로 사용)
 	public static String schoolName; 
 	public static int studentObjectCount = 0; 
+	public static int[] scoreArray = new int[1000]; 
+	
+	static {
+		System.out.println("정적블록 초기화 기능입니다.");
+		schoolName = "미성고";
+		studentObjectCount = 0; 
+		for (int i = 0; i < scoreArray.length; i++) {
+			scoreArray[i] = i; 
+		}
+	}
 	
 	//생성자(디생,매생,this통합): class
 	public Student() {
 		this(null, 0, 0, 0);
+		System.out.println("생성자함수입니다.1");
+	
 	}
 
 	public Student(String name, int kor, int eng, int math) {
@@ -25,6 +37,7 @@ public class Student {
 		this.kor = kor;
 		this.eng = eng;
 		this.math = math;
+		System.out.println("생성자함수입니다.2");
 	}
 	//멤버함수(getter, setter,calculate,print): public, overloadding(함수명같고,매개변수갯수다르고,갯수같으면타입틀려야함)
 	public String getName() {
