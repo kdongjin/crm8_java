@@ -31,8 +31,6 @@ public class Exam01 {
 		char data = str.charAt(0);  
 		System.out.printf("%c unicode : %d \n",data, (int)data);
 		
-		
-		
 		System.out.printf("-이름: %s \n",name);
 		System.out.printf("-성별: %s \n",gender);
 		System.out.printf("-나이: %d \n",age);
