@@ -4,7 +4,7 @@ public class MyThread1 extends Thread{
 	@Override
 	public void run() {
 		//일정시간동안 일을진행한다.
-		for (long i = 0; i < 1_000_000_000_000_000_000L; i++) {
+		for (long i = 0; i < Long.MAX_VALUE; i++) {
 		}
 	}
 }
