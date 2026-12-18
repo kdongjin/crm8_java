@@ -11,8 +11,6 @@ public class GenericInheritMain {
 		//자식클래스 선언하고, 제네릭멤버함수 사용
 		Chile chile = new Chile(); 
 		chile.print(30);
-		
 
 	}
-
 }
