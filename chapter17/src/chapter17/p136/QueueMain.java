@@ -1,0 +1,44 @@
+package chapter17.p136;
+
+import java.util.LinkedList;
+import java.util.Queue;
+
+public class QueueMain {
+
+	public static void main(String[] args) {
+		// 1. Queue 생성
+		Queue<Student> q = new LinkedList<Student>();
+
+		// 2. 선택해서 보는것: peek(), element():예외처리없음
+		System.out.printf("q.peek(): %s \n", q.peek());
+		// System.out.printf("q.element(): %s \n",q.element());
+
+		// 3. 입력 add(Student), offer(Student) :예외처리없음
+		q.add(new Student(1, "홍길동"));
+		q.add(new Student(2, "저길동"));
+		q.add(new Student(3, "구길동"));
+		System.out.printf("Queue<Student>: %s \n", q.toString());
+
+		// 2. 선택해서 보는것: peek(), element():예외처리없음
+		System.out.printf("q.peek(): %s \n", q.peek());
+		System.out.printf("q.element(): %s \n",q.element());
+		
+		//3. 제거  poll(), remove(),
+//		System.out.printf("q.remove(): %s \n", q.remove());
+//		System.out.printf("q.remove(): %s \n", q.remove());
+//		System.out.printf("q.remove(): %s \n", q.remove());
+//		System.out.printf("q.remove(): %s \n", q.remove());
+
+		System.out.printf("q.poll(): %s \n", q.poll());
+		System.out.printf("q.poll(): %s \n", q.poll());
+		System.out.printf("q.poll(): %s \n", q.poll());
+		System.out.printf("q.poll(): %s \n", q.poll());
+	}
+
+}
+
+
+
+
+
+
