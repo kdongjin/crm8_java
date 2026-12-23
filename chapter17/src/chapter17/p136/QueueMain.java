@@ -28,7 +28,8 @@ public class QueueMain {
 //		System.out.printf("q.remove(): %s \n", q.remove());
 //		System.out.printf("q.remove(): %s \n", q.remove());
 //		System.out.printf("q.remove(): %s \n", q.remove());
-
+	  
+		//4. 제거  poll(), remove():예외처리없음,
 		System.out.printf("q.poll(): %s \n", q.poll());
 		System.out.printf("q.poll(): %s \n", q.poll());
 		System.out.printf("q.poll(): %s \n", q.poll());
