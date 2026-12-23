@@ -20,7 +20,11 @@ public class Run {
 		이름 : 홍길동 / 과목 : 자바 / 점수 : 20*/
 		
 		//1.학생정보입력 Set으로 관리
+		//ArrayList<Student>, HashSet<Student>, HashMap<Integer,Student>, 배열
 		Set<Student> set = new HashSet<Student>();
+		Student[] stuArray = new Student[5];
+		//stuArray[0] = new Student(1, "김길동", "자바", 100);
+		
 		set.add(new Student(1, "김길동", "자바", 100));
 		set.add(new Student(2, "박길동", "디비", 50));
 		set.add(new Student(3, "이길동", "화면", 85));
@@ -30,6 +34,7 @@ public class Run {
 		
 		//2.학생정보출력
 		System.out.println("==========학생 정보 출력==========");
+		
 		for (Student student : set) {
 			System.out.printf("%s",student);
 		}
