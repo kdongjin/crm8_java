@@ -6,6 +6,7 @@ public class Music implements Comparable<Music>{
   //멤변
 	private String title;
 	private String singer; 
+	private int rank; 
   //생성자
 	public Music() {
 		this(null, null);
@@ -28,6 +29,12 @@ public class Music implements Comparable<Music>{
 	public void setSinger(String singer) {
 		this.singer = singer;
 	}
+	public int getRank() {
+		return rank;
+	}
+	public void setRank(int rank) {
+		this.rank = rank;
+	}
 	@Override
 	public int hashCode() {
 		return Objects.hash(this.title, this.singer);
@@ -42,17 +49,18 @@ public class Music implements Comparable<Music>{
 	}
 	@Override
 	public int compareTo(Music m) {
+		//1차정렬(음수,0,양수)
 		int result = this.title.compareTo(m.title);
 		if(result != 0) {
 			return result; 
 		}
+		//2차정렬
 		return this.singer.compareTo(m.singer);
 	}
 	@Override
 	public String toString() {
-		return "[" + title + ", " + singer + "]";
+		return "Music [title=" + title + ", singer=" + singer + ", rank=" + rank + "]";
 	}
-	
 }
 
 
